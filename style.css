@@ -9,6 +9,7 @@ body{
 }
 
 .menu{
+    background-color: #f5f5f5;
     position: fixed;
     top: 0;
     left: 0;
@@ -28,6 +29,8 @@ body{
 .burger{
     margin-right: 10px;
     width: 35px;
+    cursor: pointer;
+    transition: opacity 0.3s;
 }
 
 .logo{
@@ -37,6 +40,8 @@ body{
 .search{
     margin-left: 60px;
     width: 35px;
+    cursor: pointer;
+    transition: opacity 0.3s;
 }
 
 .list{
@@ -74,16 +79,31 @@ body{
 
 .chat{
  width: 35px
+ cursor: pointer;
+ transition: opacity 0.3s;
+  
 }
 
 .message {
     width: 35px;
     margin-left: 10px;
+    cursor: pointer;
+    transition: opacity 0.3s;
 }
 
 .profile{
     width: 35px;
     margin-left: 10px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.burger:hover,
+.search:hover,
+.chat:hover,
+.message:hover,
+.profile:hover {
+    opacity: 0.7;
 }
 
 .lang{
